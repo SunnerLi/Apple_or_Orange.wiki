@@ -31,7 +31,13 @@ The sunnerNet is the structure designed by myself, which is revised from the Ale
      -> conv2 -> relu2 -> maxpool2 -> norm2
 
     # 3rd
-     -> conv2 -> relu2 -> maxpool2 -> norm2
+     -> conv3 -> relu3 -> maxpool3
+
+    # 4th
+     -> conv4 -> relu4 -> maxpool4
+
+    # FC & output
+     -> FC1 -> tanh1 -> FC2 -> softmax
 ```
 
 
