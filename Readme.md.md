@@ -60,4 +60,4 @@ Result
     
 Training Data
 ----------------------
-The images are collected from Bing and google. Some images are from Fruit Image Data set(FIDS). You can also make or extend your image set. See this. 
+The images are collected from Bing and google. Some images are from Fruit Image Data set(FIDS). You can also make or extend your image set. See [this](https://github.com/SunnerLi/Apple_or_Orange/tree/master/Img/Train). 
