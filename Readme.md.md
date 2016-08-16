@@ -50,7 +50,7 @@ The sunnerNet is the structure designed by myself, which is revised from the Ale
 
     # FC & output
      -> FC1 -> tanh1 -> FC2 -> softmax
-```</br>      
+```
     
     
 Result
