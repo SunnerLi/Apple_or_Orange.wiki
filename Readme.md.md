@@ -7,7 +7,10 @@ This repo show the different model to classify the apple and orange.
   <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLbpDCLDjV4Ij6nSB618pGM6NilaoGobqVnssPgUUz7pO_pWzt" align="right"/>
 </p>
 <p align="left">
-    
+                       
+                       
+                       
+
 </p>
     
     
