@@ -10,4 +10,4 @@ It's a long history to discuss the object detection and the object recognition. 
     
 Abstract    
 ----------------------    
-hi
+This project use Keras module to construct the neural network structures. The structures include CIFAR10, VGG16, Perceptron, small perceptron and sunnerNet.     
