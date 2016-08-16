@@ -4,7 +4,7 @@ This repo show the different model to classify the apple and orange.
     
 <p>
   <img src="http://cdn.mysitemyway.com/etc-mysitemyway/icons/legacy-previews/icons/magic-marker-icons-food-beverage/115460-magic-marker-icon-food-beverage-food-apple1-sc44.png" height=256 width=256 align="left"/>
-  <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLbpDCLDjV4Ij6nSB618pGM6NilaoGobqVnssPgUUz7pO_pWzt" align="right"/>
+  <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSLbpDCLDjV4Ij6nSB618pGM6NilaoGobqVnssPgUUz7pO_pWzt" align="center"/>
 </p>
 <p align="left">
                        
