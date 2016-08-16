@@ -39,6 +39,13 @@ The sunnerNet is the structure designed by myself, which is revised from the Ale
     # FC & output
      -> FC1 -> tanh1 -> FC2 -> softmax
 ```
-
-
-       
+    
+    
+Result
+----------------------
+(Skip)
+    
+    
+Training Data
+----------------------
+The images are collected from Bing and google. Some images are from Fruit Image Data set(FIDS). You can also make or extend your image set. See this. 
