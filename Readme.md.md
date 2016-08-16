@@ -22,7 +22,17 @@ Parameter
     
 SunnerNet
 ----------------------
-* The sunnerNet is the structure designed by myself, which is revised from the AlexNet. 
+The sunnerNet is the structure designed by myself, which is revised from the AlexNet. The sunnerNet has 4 Convolutional layers. The following layer is a FC layer and the Softmax layer. The structure is shwon below. The detail parameter can refer my code.     
+```
+    # 1st
+        conv1 -> relu1 -> maxpool1 -> norm1
+
+    # 2nd
+     -> conv2 -> relu2 -> maxpool2 -> norm2
+
+    # 3rd
+     -> conv2 -> relu2 -> maxpool2 -> norm2
+```
 
 
        
