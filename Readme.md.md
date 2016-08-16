@@ -3,7 +3,7 @@
 This repo show the different model to classify the apple and orange.   
     
 <p align="left">
-  <img src="http://cdn.mysitemyway.com/etc-mysitemyway/icons/legacy-previews/icons/magic-marker-icons-food-beverage/115460-magic-marker-icon-food-beverage-food-apple1-sc44.png"/>
+  <img src="http://cdn.mysitemyway.com/etc-mysitemyway/icons/legacy-previews/icons/magic-marker-icons-food-beverage/115460-magic-marker-icon-food-beverage-food-apple1-sc44.png" height=256 width=256/>
 </p>
 <p align="right">
   <img src="https://cdn0.iconfinder.com/data/icons/food-and-drinks-vol-5/48/246-512.png"/>
